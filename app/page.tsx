@@ -6,6 +6,7 @@ const navItems = [
   { href: "#education", label: "教育背景" },
   { href: "#experience", label: "实习经历" },
   { href: "#projects", label: "项目作品" },
+  { href: "#product-design", label: "产品设计" },
   { href: "#skills", label: "技能与奖项" },
 ];
 
@@ -518,14 +519,22 @@ export default function Home() {
             ))}
         </div>
 
-        <div className="project-full-link-wrap">
+        <div className="project-full-link-wrap" id="product-design">
           <a
             className="project-full-link"
             href="https://www.kdocs.cn/l/ccV9ooOuInI2"
             target="_blank"
             rel="noreferrer"
           >
-            查看完整作品链接 <Arrow />
+            项目经历作品集 <Arrow />
+          </a>
+          <a
+            className="project-full-link"
+            href="https://www.kdocs.cn/l/cmuKylx67Mqz"
+            target="_blank"
+            rel="noreferrer"
+          >
+            产品设计作品集 <Arrow />
           </a>
         </div>
       </section>
