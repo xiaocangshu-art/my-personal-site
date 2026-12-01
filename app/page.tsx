@@ -629,7 +629,7 @@ export default function Home() {
           </div>
           <div>
             <span>Phone</span>
-            <a href="tel:15357840207">15357840207</a>
+            <a href="tel:19700779033">19700779033</a>
           </div>
           <div>
             <span>Location</span>
